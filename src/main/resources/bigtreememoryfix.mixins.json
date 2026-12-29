@@ -4,7 +4,7 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "net.legacyfabric.example.mixin",
+  "package": "me.molten.bigtreememoryfix.mixin",
   "compatibilityLevel": "JAVA_8",
   "mixins": [
     "BigTreeMemoryMixin"

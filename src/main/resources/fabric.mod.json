@@ -1,17 +1,17 @@
 
 {
   "schemaVersion": 1,
-  "id": "memoryfix",
+  "id": "bigtreememoryfix",
   "version": "${version}",
-  "name": "Minecraft 1.7.10 Memory Fix",
-  "description": "Fixes memory retention caused by big-tree generation and Legacy Fabric networking sessions.",
+  "name": "BigTree Memory Fix v1.0.0",
+  "description": "Fixes a memory leak caused by BigTreeFeature retaining references to worlds after tree generation.",
   "authors": [
     "molten"
   ],
   "license": "MIT",
   "environment": "*",
   "mixins": [
-    "modid.mixins.json"
+    "bigtreememoryfix.mixins.json"
   ],
 
 "depends": {

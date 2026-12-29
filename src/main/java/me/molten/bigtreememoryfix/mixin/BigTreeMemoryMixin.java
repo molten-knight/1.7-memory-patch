@@ -1,8 +1,6 @@
 
 
-package net.legacyfabric.example.mixin;
-
-import java.util.Random;
+package me.molten.bigtreememoryfix.mixin;
 
 import net.minecraft.world.World;
 import net.minecraft.world.gen.feature.BigTreeFeature;
@@ -23,14 +21,7 @@ public abstract class BigTreeMemoryMixin {
         method = "method_4028(Lnet/minecraft/world/World;Ljava/util/Random;III)Z",
         at = @At("RETURN")
     )
-    private void memoryfix$releaseWorld(
-            World world,
-            Random random,
-            int x,
-            int y,
-            int z,
-            CallbackInfoReturnable<Boolean> cir) {
-
+    private void memoryfix$releaseWorld(CallbackInfoReturnable<Boolean> cir) {
         this.world = null;
     }
 }
